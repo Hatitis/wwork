@@ -7890,5 +7890,33 @@
       "rawText": "Lukket for henvendelserUngdomsbolig på Sluseholmen - privat bolig med ekstraordinære fællesfaciliteterVed Stigbordene 14, 1., 10, 2450 København SV1. sal1 vær.37 m²7.350 kr./md"
     },
     "current": {}
+  },
+  {
+    "type": "LISTING_REMOVED",
+    "listingId": "https://udlejning.cej.dk/boliger/a240838d5ae84abf9b42e48aed947aad",
+    "listingUrl": "https://udlejning.cej.dk/boliger/a240838d5ae84abf9b42e48aed947aad",
+    "occurredAt": "2026-11-30T16:04:46.814Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "Skøn 1-værelses lejlighed på Nørrebro",
+    "summary": "Listing removed: Skøn 1-værelses lejlighed på Nørrebro",
+    "previous": {
+      "id": "https://udlejning.cej.dk/boliger/a240838d5ae84abf9b42e48aed947aad",
+      "url": "https://udlejning.cej.dk/boliger/a240838d5ae84abf9b42e48aed947aad",
+      "title": "Skøn 1-værelses lejlighed på Nørrebro",
+      "address": "",
+      "locationText": "",
+      "floor": "1. sal",
+      "rooms": 1,
+      "sizeM2": 31,
+      "monthlyPriceDkk": 8500,
+      "status": "Lukket for henvendelser",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-11-06T16:11:35.668Z",
+      "lastSeenAt": "2026-11-30T04:31:23.933Z",
+      "rawText": "Lukket for henvendelserSkøn 1-værelses lejlighed på NørrebroSigurdsgade 31, 1., 8, 2200 København N1. sal1 vær.31 m²8.500 kr./md"
+    },
+    "current": {}
   }
 ]
