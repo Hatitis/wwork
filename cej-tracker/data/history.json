@@ -8002,5 +8002,77 @@
       "rawText": "Lukket for henvendelser1-værelses bolig i NæstvedPræstøvej 37A, 1., 12, 4700 Næstved1. sal1 vær.40 m²3.780 kr./md"
     },
     "current": {}
+  },
+  {
+    "type": "LISTING_NEW",
+    "listingId": "https://udlejning.cej.dk/boliger/11c695cf75c045c792f2a58d81e80098",
+    "listingUrl": "https://udlejning.cej.dk/boliger/11c695cf75c045c792f2a58d81e80098",
+    "occurredAt": "2026-12-03T03:09:54.616Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "1- værelses i København SV",
+    "summary": "New listing: 1- værelses i København SV",
+    "previous": {},
+    "current": {
+      "id": "https://udlejning.cej.dk/boliger/11c695cf75c045c792f2a58d81e80098",
+      "url": "https://udlejning.cej.dk/boliger/11c695cf75c045c792f2a58d81e80098",
+      "title": "1- værelses i København SV",
+      "address": "",
+      "locationText": "",
+      "floor": "2. sal",
+      "rooms": 1,
+      "sizeM2": 40,
+      "monthlyPriceDkk": 7700,
+      "status": "ACTIVE",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-03T03:09:54.616Z",
+      "lastSeenAt": "2026-12-03T03:09:54.616Z",
+      "rawText": "1- værelses i København SV Støberigade 8, 2., 19, 2450 København SV2. sal1 vær.40 m²7.700 kr./md"
+    }
+  },
+  {
+    "type": "LISTING_NEW",
+    "listingId": "https://udlejning.cej.dk/boliger/28830b8c94754b9cb20509b9899f0c7f",
+    "listingUrl": "https://udlejning.cej.dk/boliger/28830b8c94754b9cb20509b9899f0c7f",
+    "occurredAt": "2026-12-03T03:09:54.616Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "Charmerende og lys 3-Værelses lejlighed",
+    "summary": "New listing: Charmerende og lys 3-Værelses lejlighed",
+    "previous": {},
+    "current": {
+      "id": "https://udlejning.cej.dk/boliger/28830b8c94754b9cb20509b9899f0c7f",
+      "url": "https://udlejning.cej.dk/boliger/28830b8c94754b9cb20509b9899f0c7f",
+      "title": "Charmerende og lys 3-Værelses lejlighed",
+      "address": "",
+      "locationText": "",
+      "floor": "2. sal",
+      "rooms": 3,
+      "sizeM2": 78,
+      "monthlyPriceDkk": 12000,
+      "status": "ACTIVE",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-03T03:09:54.616Z",
+      "lastSeenAt": "2026-12-03T03:09:54.616Z",
+      "rawText": "Charmerende og lys 3-Værelses lejlighedOrdrupvej 143B, 2., tv, 2920 Charlottenlund2. sal3 vær.78 m²12.000 kr./md"
+    }
+  },
+  {
+    "type": "STATUS_CHANGED",
+    "listingId": "https://udlejning.cej.dk/boliger/1ba3474446084e008ea280f1e0b65acf",
+    "listingUrl": "https://udlejning.cej.dk/boliger/1ba3474446084e008ea280f1e0b65acf",
+    "occurredAt": "2026-12-03T03:09:54.616Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "2-værelses studiebolig på Teglholmen",
+    "summary": "Status changed: Reserveret -> ACTIVE",
+    "previous": {
+      "status": "Reserveret"
+    },
+    "current": {
+      "status": "ACTIVE"
+    }
   }
 ]
