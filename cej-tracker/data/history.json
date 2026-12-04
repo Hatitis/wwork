@@ -8074,5 +8074,21 @@
     "current": {
       "status": "ACTIVE"
     }
+  },
+  {
+    "type": "STATUS_CHANGED",
+    "listingId": "https://udlejning.cej.dk/boliger/28830b8c94754b9cb20509b9899f0c7f",
+    "listingUrl": "https://udlejning.cej.dk/boliger/28830b8c94754b9cb20509b9899f0c7f",
+    "occurredAt": "2026-12-04T13:55:12.175Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "Charmerende og lys 3-Værelses lejlighed",
+    "summary": "Status changed: ACTIVE -> Lukket for henvendelser",
+    "previous": {
+      "status": "ACTIVE"
+    },
+    "current": {
+      "status": "Lukket for henvendelser"
+    }
   }
 ]
