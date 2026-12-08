@@ -1,20 +1,105 @@
 [
   {
-    "id": "https://udlejning.cej.dk/boliger/11c695cf75c045c792f2a58d81e80098",
-    "url": "https://udlejning.cej.dk/boliger/11c695cf75c045c792f2a58d81e80098",
-    "title": "1- værelses i København SV",
+    "id": "https://udlejning.cej.dk/boliger/f35fdae763744178ad33facbf754386d",
+    "url": "https://udlejning.cej.dk/boliger/f35fdae763744178ad33facbf754386d",
+    "title": "1-værelses i København SV",
+    "address": "",
+    "locationText": "",
+    "floor": "3. sal",
+    "rooms": 1,
+    "sizeM2": 37,
+    "monthlyPriceDkk": 7600,
+    "status": "ACTIVE",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "firstSeenAt": "2026-12-08T20:02:59.527Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
+    "rawText": "1-værelses i København SVStøberigade 8, 3., 9, 2450 København SV3. sal1 vær.37 m²7.600 kr./md"
+  },
+  {
+    "id": "https://udlejning.cej.dk/boliger/4e575d6d544c4706b862af72fb49fb14",
+    "url": "https://udlejning.cej.dk/boliger/4e575d6d544c4706b862af72fb49fb14",
+    "title": "1-værelses i København SV",
+    "address": "",
+    "locationText": "",
+    "floor": "4. sal",
+    "rooms": 1,
+    "sizeM2": 55,
+    "monthlyPriceDkk": 10175,
+    "status": "ACTIVE",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "firstSeenAt": "2026-12-08T20:02:59.527Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
+    "rawText": "1-værelses i København SVStøberigade 8, 4., 29, 2450 København SV4. sal1 vær.55 m²10.175 kr./md"
+  },
+  {
+    "id": "https://udlejning.cej.dk/boliger/d482caab477b4271b44950d98981ea7f",
+    "url": "https://udlejning.cej.dk/boliger/d482caab477b4271b44950d98981ea7f",
+    "title": "1-værelses med hems i København SV",
+    "address": "",
+    "locationText": "",
+    "floor": "3. sal",
+    "rooms": 1,
+    "sizeM2": 34,
+    "monthlyPriceDkk": 7200,
+    "status": "ACTIVE",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "firstSeenAt": "2026-12-08T20:02:59.527Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
+    "rawText": "1-værelses med hems i København SVStøberigade 8, 3., 4, 2450 København SV3. sal1 vær.34 m²7.200 kr./md"
+  },
+  {
+    "id": "https://udlejning.cej.dk/boliger/98150935c729405c82da89f52b859509",
+    "url": "https://udlejning.cej.dk/boliger/98150935c729405c82da89f52b859509",
+    "title": "1-værelses med hems i København SV",
+    "address": "",
+    "locationText": "",
+    "floor": "3. sal",
+    "rooms": 1,
+    "sizeM2": 40,
+    "monthlyPriceDkk": 7800,
+    "status": "ACTIVE",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "firstSeenAt": "2026-12-08T20:02:59.527Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
+    "rawText": "1-værelses med hems i København SVStøberigade 8, 3., 18, 2450 København SV3. sal1 vær.40 m²7.800 kr./md"
+  },
+  {
+    "id": "https://udlejning.cej.dk/boliger/057ea41c1e3a4ab7899e446e01a661de",
+    "url": "https://udlejning.cej.dk/boliger/057ea41c1e3a4ab7899e446e01a661de",
+    "title": "1-værelses studiebolig i Sydhavnen",
+    "address": "",
+    "locationText": "",
+    "floor": "4. sal",
+    "rooms": 1,
+    "sizeM2": 45,
+    "monthlyPriceDkk": 8850,
+    "status": "ACTIVE",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "firstSeenAt": "2026-12-08T20:02:59.527Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
+    "rawText": "1-værelses studiebolig i SydhavnenStøberigade 8, 4., 7, 2450 København SV4. sal1 vær.45 m²8.850 kr./md"
+  },
+  {
+    "id": "https://udlejning.cej.dk/boliger/833d771a3077459fb682a425b4a6aaf3",
+    "url": "https://udlejning.cej.dk/boliger/833d771a3077459fb682a425b4a6aaf3",
+    "title": "1-værelses studiebolig på Teglholmen",
     "address": "",
     "locationText": "",
     "floor": "2. sal",
     "rooms": 1,
-    "sizeM2": 40,
-    "monthlyPriceDkk": 7700,
+    "sizeM2": 37,
+    "monthlyPriceDkk": 7500,
     "status": "ACTIVE",
     "source": "cej",
     "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
-    "firstSeenAt": "2026-12-03T03:09:54.616Z",
-    "lastSeenAt": "2026-12-08T07:54:13.084Z",
-    "rawText": "1- værelses i København SV Støberigade 8, 2., 19, 2450 København SV2. sal1 vær.40 m²7.700 kr./md"
+    "firstSeenAt": "2026-12-08T20:02:59.527Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
+    "rawText": "1-værelses studiebolig på TeglholmenStøberigade 8, 2., 9, 2450 København SV2. sal1 vær.37 m²7.500 kr./md"
   },
   {
     "id": "https://udlejning.cej.dk/boliger/28830b8c94754b9cb20509b9899f0c7f",
@@ -30,7 +115,7 @@
     "source": "cej",
     "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
     "firstSeenAt": "2026-12-03T03:09:54.616Z",
-    "lastSeenAt": "2026-12-08T07:54:13.084Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
     "rawText": "Lukket for henvendelserCharmerende og lys 3-Værelses lejlighedOrdrupvej 143B, 2., tv, 2920 Charlottenlund2. sal3 vær.78 m²12.000 kr./md"
   },
   {
@@ -40,15 +125,15 @@
     "address": "",
     "locationText": "",
     "floor": "1. sal",
-    "rooms": 2,
+    "rooms": 1,
     "sizeM2": 40,
     "monthlyPriceDkk": 5840,
     "status": "Lukket for henvendelser",
     "source": "cej",
     "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
     "firstSeenAt": "2026-12-02T03:40:00.661Z",
-    "lastSeenAt": "2026-12-08T07:54:13.084Z",
-    "rawText": "Lukket for henvendelser2-Værelses lejlighed i København NVTomsgårdsvej 93, 1., tv, 2400 København NV1. sal2 vær.40 m²5.840 kr./md"
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
+    "rawText": "Lukket for henvendelser2-Værelses lejlighed i København NVTomsgårdsvej 93, 1., tv, 2400 København NV1. sal1 vær.40 m²5.840 kr./md"
   },
   {
     "id": "https://udlejning.cej.dk/boliger/23d8305e8e3d8453288d3afc6ca394c8",
@@ -64,7 +149,7 @@
     "source": "cej",
     "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
     "firstSeenAt": "2026-12-02T03:40:00.661Z",
-    "lastSeenAt": "2026-12-08T07:54:13.084Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
     "rawText": "Lukket for henvendelser1- værelses i hjertet af NordvestHovmestervej 33, st., th, 2400 København NVStuen1 vær.42 m²6.083 kr./md"
   },
   {
@@ -81,7 +166,7 @@
     "source": "cej",
     "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
     "firstSeenAt": "2026-11-17T17:28:46.852Z",
-    "lastSeenAt": "2026-12-08T07:54:13.084Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
     "rawText": "Lukket for henvendelser1-værelses lejlighed i NæstvedPræstøvej 37A, st., 7, 4700 NæstvedStuen1 vær.40 m²3.873 kr./md"
   },
   {
@@ -98,7 +183,7 @@
     "source": "cej",
     "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
     "firstSeenAt": "2026-11-09T10:16:59.482Z",
-    "lastSeenAt": "2026-12-08T07:54:13.084Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
     "rawText": "Lukket for henvendelserLys og moderne 2-værelses i Ballerup 2750Lautruphøj 3E, st., tv, 2750 BallerupStuen2 vær.75 m²10.875 kr./md"
   },
   {
@@ -115,7 +200,7 @@
     "source": "cej",
     "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
     "firstSeenAt": "2026-11-09T10:16:59.482Z",
-    "lastSeenAt": "2026-12-08T07:54:13.084Z",
+    "lastSeenAt": "2026-12-08T20:02:59.527Z",
     "rawText": "2-værelses studiebolig på TeglholmenStøberigade 8, 1., 11, 2450 København SV1. sal2 vær.50 m²9.700 kr./md"
   }
 ]
