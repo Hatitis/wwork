@@ -8358,5 +8358,105 @@
       "rawText": "Lukket for henvendelser1-værelses lejlighed i NæstvedPræstøvej 37A, st., 7, 4700 NæstvedStuen1 vær.40 m²3.873 kr./md"
     },
     "current": {}
+  },
+  {
+    "type": "LISTING_NEW",
+    "listingId": "https://udlejning.cej.dk/boliger/b3a185481c8ae535b3fdd18126bedb9e",
+    "listingUrl": "https://udlejning.cej.dk/boliger/b3a185481c8ae535b3fdd18126bedb9e",
+    "occurredAt": "2026-12-11T00:58:08.668Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "Klassisk 2-værelses på Nørrebro",
+    "summary": "New listing: Klassisk 2-værelses på Nørrebro",
+    "previous": {},
+    "current": {
+      "id": "https://udlejning.cej.dk/boliger/b3a185481c8ae535b3fdd18126bedb9e",
+      "url": "https://udlejning.cej.dk/boliger/b3a185481c8ae535b3fdd18126bedb9e",
+      "title": "Klassisk 2-værelses på Nørrebro",
+      "address": "",
+      "locationText": "",
+      "floor": "1. sal",
+      "rooms": 2,
+      "sizeM2": 51,
+      "monthlyPriceDkk": 8500,
+      "status": "Lukket for henvendelser",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-11T00:58:08.668Z",
+      "lastSeenAt": "2026-12-11T00:58:08.668Z",
+      "rawText": "Lukket for henvendelserKlassisk 2-værelses på NørrebroRådmandsgade 8, 1., th, 2200 København N1. sal2 vær.51 m²8.500 kr./md"
+    }
+  },
+  {
+    "type": "STATUS_CHANGED",
+    "listingId": "https://udlejning.cej.dk/boliger/1ba3474446084e008ea280f1e0b65acf",
+    "listingUrl": "https://udlejning.cej.dk/boliger/1ba3474446084e008ea280f1e0b65acf",
+    "occurredAt": "2026-12-11T00:58:08.668Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "2-værelses studiebolig på Teglholmen",
+    "summary": "Status changed: ACTIVE -> Reserveret",
+    "previous": {
+      "status": "ACTIVE"
+    },
+    "current": {
+      "status": "Reserveret"
+    }
+  },
+  {
+    "type": "LISTING_REMOVED",
+    "listingId": "https://udlejning.cej.dk/boliger/d3b048cdbfa411ab3879c6e948f9e64b",
+    "listingUrl": "https://udlejning.cej.dk/boliger/d3b048cdbfa411ab3879c6e948f9e64b",
+    "occurredAt": "2026-12-11T00:58:08.668Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "2-Værelses lejlighed i København NV",
+    "summary": "Listing removed: 2-Værelses lejlighed i København NV",
+    "previous": {
+      "id": "https://udlejning.cej.dk/boliger/d3b048cdbfa411ab3879c6e948f9e64b",
+      "url": "https://udlejning.cej.dk/boliger/d3b048cdbfa411ab3879c6e948f9e64b",
+      "title": "2-Værelses lejlighed i København NV",
+      "address": "",
+      "locationText": "",
+      "floor": "1. sal",
+      "rooms": 1,
+      "sizeM2": 40,
+      "monthlyPriceDkk": 5840,
+      "status": "Lukket for henvendelser",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-02T03:40:00.661Z",
+      "lastSeenAt": "2026-12-10T07:52:00.336Z",
+      "rawText": "Lukket for henvendelser2-Værelses lejlighed i København NVTomsgårdsvej 93, 1., tv, 2400 København NV1. sal1 vær.40 m²5.840 kr./md"
+    },
+    "current": {}
+  },
+  {
+    "type": "LISTING_REMOVED",
+    "listingId": "https://udlejning.cej.dk/boliger/b99c5d12d09947a1a9c764fda2f98bb9",
+    "listingUrl": "https://udlejning.cej.dk/boliger/b99c5d12d09947a1a9c764fda2f98bb9",
+    "occurredAt": "2026-12-11T00:58:08.668Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "Lys og moderne 2-værelses i Ballerup 2750",
+    "summary": "Listing removed: Lys og moderne 2-værelses i Ballerup 2750",
+    "previous": {
+      "id": "https://udlejning.cej.dk/boliger/b99c5d12d09947a1a9c764fda2f98bb9",
+      "url": "https://udlejning.cej.dk/boliger/b99c5d12d09947a1a9c764fda2f98bb9",
+      "title": "Lys og moderne 2-værelses i Ballerup 2750",
+      "address": "Lys og moderne 2-værelses i Ballerup 2750",
+      "locationText": "Lys og moderne 2-værelses i Ballerup 2750",
+      "floor": "Stuen",
+      "rooms": 2,
+      "sizeM2": 75,
+      "monthlyPriceDkk": 10875,
+      "status": "Lukket for henvendelser",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-11-09T10:16:59.482Z",
+      "lastSeenAt": "2026-12-10T07:52:00.336Z",
+      "rawText": "Lukket for henvendelserLys og moderne 2-værelses i Ballerup 2750Lautruphøj 3E, st., tv, 2750 BallerupStuen2 vær.75 m²10.875 kr./md"
+    },
+    "current": {}
   }
 ]
