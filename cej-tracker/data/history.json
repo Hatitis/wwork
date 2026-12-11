@@ -8458,5 +8458,61 @@
       "rawText": "Lukket for henvendelserLys og moderne 2-værelses i Ballerup 2750Lautruphøj 3E, st., tv, 2750 BallerupStuen2 vær.75 m²10.875 kr./md"
     },
     "current": {}
+  },
+  {
+    "type": "LISTING_NEW",
+    "listingId": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+    "listingUrl": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+    "occurredAt": "2026-12-11T16:16:18.603Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "1-værelses bolig med unikke fælles faciliteter!",
+    "summary": "New listing: 1-værelses bolig med unikke fælles faciliteter!",
+    "previous": {},
+    "current": {
+      "id": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+      "url": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+      "title": "1-værelses bolig med unikke fælles faciliteter!",
+      "address": "",
+      "locationText": "",
+      "floor": "2. sal",
+      "rooms": 1,
+      "sizeM2": 36,
+      "monthlyPriceDkk": 8100,
+      "status": "ACTIVE",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-11T16:16:18.603Z",
+      "lastSeenAt": "2026-12-11T16:16:18.603Z",
+      "rawText": "1-værelses bolig med unikke fælles faciliteter!Ved Stigbordene 14, 2., 5, 2450 København SV2. sal1 vær.36 m²8.100 kr./md"
+    }
+  },
+  {
+    "type": "LISTING_NEW",
+    "listingId": "https://udlejning.cej.dk/boliger/6598100068eb44beab8d7894e489c0a7",
+    "listingUrl": "https://udlejning.cej.dk/boliger/6598100068eb44beab8d7894e489c0a7",
+    "occurredAt": "2026-12-11T16:16:18.603Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "1-Værelses lejlighed på Nørrebro",
+    "summary": "New listing: 1-Værelses lejlighed på Nørrebro",
+    "previous": {},
+    "current": {
+      "id": "https://udlejning.cej.dk/boliger/6598100068eb44beab8d7894e489c0a7",
+      "url": "https://udlejning.cej.dk/boliger/6598100068eb44beab8d7894e489c0a7",
+      "title": "1-Værelses lejlighed på Nørrebro",
+      "address": "",
+      "locationText": "",
+      "floor": "Stuen",
+      "rooms": 1,
+      "sizeM2": 31,
+      "monthlyPriceDkk": 8500,
+      "status": "ACTIVE",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-11T16:16:18.603Z",
+      "lastSeenAt": "2026-12-11T16:16:18.603Z",
+      "rawText": "1-Værelses lejlighed på NørrebroSigurdsgade 27C, 2200 København NStuen1 vær.31 m²8.500 kr./md"
+    }
   }
 ]
