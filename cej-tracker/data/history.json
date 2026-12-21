@@ -8714,5 +8714,49 @@
     "current": {
       "status": "Reserveret"
     }
+  },
+  {
+    "type": "LISTING_NEW",
+    "listingId": "https://udlejning.cej.dk/boliger/f8506cdeaf0e4b7788a8081bf15b8ef3",
+    "listingUrl": "https://udlejning.cej.dk/boliger/f8506cdeaf0e4b7788a8081bf15b8ef3",
+    "occurredAt": "2026-12-21T16:58:36.044Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "3-værelses bolig på skønne Ordrupvej",
+    "summary": "New listing: 3-værelses bolig på skønne Ordrupvej",
+    "previous": {},
+    "current": {
+      "id": "https://udlejning.cej.dk/boliger/f8506cdeaf0e4b7788a8081bf15b8ef3",
+      "url": "https://udlejning.cej.dk/boliger/f8506cdeaf0e4b7788a8081bf15b8ef3",
+      "title": "3-værelses bolig på skønne Ordrupvej",
+      "address": "",
+      "locationText": "",
+      "floor": "3. sal",
+      "rooms": 3,
+      "sizeM2": 76,
+      "monthlyPriceDkk": 11658,
+      "status": "ACTIVE",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-21T16:58:36.044Z",
+      "lastSeenAt": "2026-12-21T16:58:36.044Z",
+      "rawText": "3-værelses bolig på skønne OrdrupvejOrdrupvej 102A, 3., th, 2920 Charlottenlund3. sal3 vær.76 m²11.658 kr./md"
+    }
+  },
+  {
+    "type": "STATUS_CHANGED",
+    "listingId": "https://udlejning.cej.dk/boliger/69824d705ece4e968fc33f931cae0e84",
+    "listingUrl": "https://udlejning.cej.dk/boliger/69824d705ece4e968fc33f931cae0e84",
+    "occurredAt": "2026-12-21T16:58:36.044Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "1-værelses bolig i moderne ejendom med unikke fællesarealer",
+    "summary": "Status changed: ACTIVE -> Lukket for henvendelser",
+    "previous": {
+      "status": "ACTIVE"
+    },
+    "current": {
+      "status": "Lukket for henvendelser"
+    }
   }
 ]
