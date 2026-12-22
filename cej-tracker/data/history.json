@@ -8758,5 +8758,21 @@
     "current": {
       "status": "Lukket for henvendelser"
     }
+  },
+  {
+    "type": "STATUS_CHANGED",
+    "listingId": "https://udlejning.cej.dk/boliger/f8506cdeaf0e4b7788a8081bf15b8ef3",
+    "listingUrl": "https://udlejning.cej.dk/boliger/f8506cdeaf0e4b7788a8081bf15b8ef3",
+    "occurredAt": "2026-12-22T11:28:55.658Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "3-værelses bolig på skønne Ordrupvej",
+    "summary": "Status changed: ACTIVE -> Lukket for henvendelser",
+    "previous": {
+      "status": "ACTIVE"
+    },
+    "current": {
+      "status": "Lukket for henvendelser"
+    }
   }
 ]
