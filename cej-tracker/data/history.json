@@ -8774,5 +8774,61 @@
     "current": {
       "status": "Lukket for henvendelser"
     }
+  },
+  {
+    "type": "LISTING_REMOVED",
+    "listingId": "https://udlejning.cej.dk/boliger/69824d705ece4e968fc33f931cae0e84",
+    "listingUrl": "https://udlejning.cej.dk/boliger/69824d705ece4e968fc33f931cae0e84",
+    "occurredAt": "2026-12-30T16:29:01.742Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "1-værelses bolig i moderne ejendom med unikke fællesarealer",
+    "summary": "Listing removed: 1-værelses bolig i moderne ejendom med unikke fællesarealer",
+    "previous": {
+      "id": "https://udlejning.cej.dk/boliger/69824d705ece4e968fc33f931cae0e84",
+      "url": "https://udlejning.cej.dk/boliger/69824d705ece4e968fc33f931cae0e84",
+      "title": "1-værelses bolig i moderne ejendom med unikke fællesarealer",
+      "address": "",
+      "locationText": "",
+      "floor": "Stuen",
+      "rooms": 1,
+      "sizeM2": 37,
+      "monthlyPriceDkk": 8400,
+      "status": "Lukket for henvendelser",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-16T18:17:48.661Z",
+      "lastSeenAt": "2026-12-30T08:33:09.739Z",
+      "rawText": "Lukket for henvendelser1-værelses bolig i moderne ejendom med unikke fællesarealer Ved Stigbordene 10, st., 3, 2450 København SVStuen1 vær.37 m²8.400 kr./md"
+    },
+    "current": {}
+  },
+  {
+    "type": "LISTING_REMOVED",
+    "listingId": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+    "listingUrl": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+    "occurredAt": "2026-12-30T16:29:01.742Z",
+    "source": "cej",
+    "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+    "title": "1-værelses bolig med unikke fælles faciliteter!",
+    "summary": "Listing removed: 1-værelses bolig med unikke fælles faciliteter!",
+    "previous": {
+      "id": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+      "url": "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
+      "title": "1-værelses bolig med unikke fælles faciliteter!",
+      "address": "",
+      "locationText": "",
+      "floor": "2. sal",
+      "rooms": 1,
+      "sizeM2": 36,
+      "monthlyPriceDkk": 8100,
+      "status": "Reserveret",
+      "source": "cej",
+      "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment",
+      "firstSeenAt": "2026-12-11T16:16:18.603Z",
+      "lastSeenAt": "2026-12-30T08:33:09.739Z",
+      "rawText": "Reserveret1-værelses bolig med unikke fælles faciliteter!Ved Stigbordene 14, 2., 5, 2450 København SV2. sal1 vær.36 m²8.100 kr./md"
+    },
+    "current": {}
   }
 ]

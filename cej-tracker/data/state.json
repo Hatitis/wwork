@@ -1,11 +1,11 @@
 {
-  "lastRunAt": "2026-12-30T08:33:09.739Z",
-  "lastSuccessAt": "2026-12-30T08:33:09.739Z",
-  "lastFetchAt": "2026-12-30T08:33:09.780Z",
-  "lastParseAt": "2026-12-30T08:33:09.739Z",
+  "lastRunAt": "2026-12-30T16:29:01.742Z",
+  "lastSuccessAt": "2026-12-30T16:29:01.742Z",
+  "lastFetchAt": "2026-12-30T16:29:01.773Z",
+  "lastParseAt": "2026-12-30T16:29:01.742Z",
   "lastError": null,
   "consecutiveFailures": 0,
-  "lastSnapshotCount": 12,
+  "lastSnapshotCount": 10,
   "lastHeartbeatLocalDate": "2026-12-26",
   "lastHeartbeatSentAt": "2026-12-26T07:09:19.472Z",
   "searchUrl": "https://udlejning.cej.dk/find-bolig/overblik?collection=residences&monthlyPrice=0-12000&p=sj%C3%A6lland%2Ck%C3%B8benhavn&types=apartment"
